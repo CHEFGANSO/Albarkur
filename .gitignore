@@ -136,3 +136,15 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Profiler captures
+/[Pp]rofilerCaptures/
+
+# Windows operating system files
+Thumbs.db
+Desktop.ini
+
+# macOS operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
